@@ -3,6 +3,7 @@ Calculator Module
 Provides basic arithmetic functions with input validation.
 """
 
+
 def add(a, b):
     """Return the sum of two numbers."""
     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
@@ -27,9 +28,9 @@ def multiply(a, b):
 def divide(a, b):
     """Return the division of two numbers."""
     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        raise TypeError("Both arguments must be numbers")
+        raise TypeError("Division requires numeric inputs")
     if b == 0:
-        raise ZeroDivisionError("Cannot divide by zero")
+        raise ValueError("Cannot divide by zero")
     return a / b
 
 
@@ -43,7 +44,7 @@ def divide(a, b):
 # def square_root(a):
 #     """Return the square root of a number."""
 #     if not isinstance(a, (int, float)):
-#         raise TypeError("Argument must be a number")
+#         raise TypeError("Square root requires a numeric input")
 #     if a < 0:
-#         raise ValueError("Cannot take square root of negative number")
+#         raise ValueError("Cannot calculate square root of a negative number")
 #     return a ** 0.5
