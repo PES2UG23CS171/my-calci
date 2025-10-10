@@ -1,50 +1,42 @@
 """
-Calculator Module
-Provides basic arithmetic functions with input validation.
+Calculator Module - Basic arithmetic operations
+Students will extend this with more functions
 """
 
 
 def add(a, b):
-    """Return the sum of two numbers."""
-    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        raise TypeError("Both arguments must be numbers")
+    """Add two numbers together"""
     return a + b
 
 
 def subtract(a, b):
-    """Return the difference between two numbers."""
-    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        raise TypeError("Both arguments must be numbers")
+    """Subtract b from a"""
     return a - b
 
 
 def multiply(a, b):
-    """Return the product of two numbers."""
-    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        raise TypeError("Both arguments must be numbers")
+    """Multiply two numbers"""
     return a * b
 
 
 def divide(a, b):
-    """Return the division of two numbers."""
-    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        raise TypeError("Division requires numeric inputs")
-    if b == 0:
-        raise ValueError("Cannot divide by zero")
+    """Divide a by b"""
     return a / b
 
 
 # def power(a, b):
-#     """Return a raised to the power of b."""
-#     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-#         raise TypeError("Both arguments must be numbers")
-#     return a ** b
+#     """Raise a to the power of b"""
+#     return a**b
 
 
 # def square_root(a):
-#     """Return the square root of a number."""
-#     if not isinstance(a, (int, float)):
-#         raise TypeError("Square root requires a numeric input")
+#     """Calculate the square root of a"""
 #     if a < 0:
-#         raise ValueError("Cannot calculate square root of a negative number")
-#     return a ** 0.5
+#         raise ValueError("Cannot calculate square root of negative number")
+#     return a**0.5
+
+
+if __name__ == "__main__":
+    print("🧮 Calculator Module")
+    print(f"2 + 3 = {add(2, 3)}")
+    print(f"5 - 2 = {subtract(5, 2)}")
